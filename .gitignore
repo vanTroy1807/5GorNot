@@ -14,3 +14,7 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local prototype and device dumps
+network_blocker_original.py
+tests/telephony*.txt
